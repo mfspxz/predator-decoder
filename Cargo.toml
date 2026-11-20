@@ -1,0 +1,11 @@
+[package]
+name = "predator-decoder"
+version = "0.1.0"
+edition = "2021"
+description = "EV-targeted intervention framework and three-body dyad dynamics for abuse-pattern decoding. General framework only; no personal data."
+license = "MIT"
+
+[dependencies]
+serde_json = "1"
+organelle-host = { path = "../organelles/crates/organelle-host" }
+organelle-manifest = { path = "../organelles/crates/organelle-manifest" }
